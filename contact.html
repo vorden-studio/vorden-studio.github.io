@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>צור קשר — VORDEN STUDIO</title>
+<meta name="description" content="ספרו לנו מה אתם צריכים ונחזור אליכם.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:title" content="צור קשר — VORDEN STUDIO">
+<meta property="og:description" content="ספרו לנו מה אתם צריכים ונחזור אליכם.">
+<meta property="og:image" content="assets/img/hero-poster.jpg">
+<link rel="alternate" hreflang="he" href="contact.html">
+<link rel="alternate" hreflang="en" href="en/contact.html">
+<link rel="icon" href="assets/img/vorden-v-logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@200;300;400;500&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.2.6/swiper-bundle.min.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-barba="wrapper">
+<header class="site-head">
+  <a class="mark" href="index.html" aria-label="VORDEN STUDIO">VORDEN<small>STUDIO</small></a>
+  <nav class="nav"><a href="index.html" data-ns="home">בית</a><a href="services.html" data-ns="services">שירותים</a><a href="contact.html" data-ns="contact" aria-current="page">צור קשר</a><a class="lang" href="en/contact.html" hreflang="en">EN</a>
+    <button class="menu-btn" aria-label="תפריט" aria-expanded="false"><i></i><i></i></button></nav>
+</header>
+<div class="mobile-menu"><a href="index.html" data-ns="home">בית</a><a href="services.html" data-ns="services">שירותים</a><a href="contact.html" data-ns="contact" aria-current="page">צור קשר</a></div>
+<div class="curtain" aria-hidden="true"></div>
+
+<main data-barba="container" data-barba-namespace="contact">
+
+    <section class="page-head">
+      <div class="wrap">
+        <span class="eyebrow" data-reveal=".2">CONTACT</span>
+        <h1 data-blur=".3" tabindex="-1">בואו נדבר.</h1>
+        <p class="lead" data-reveal=".9">ספרו לנו מה אתם צריכים, ונחזור אליכם.</p>
+      </div>
+    </section>
+    <section class="contact">
+      <div class="wrap contact-grid">
+        <form class="lead-form" novalidate data-reveal="1">
+          <div class="field"><label for="f-name">שם</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="f-phone">טלפון</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+          <fieldset class="field"><legend>מה מעניין אתכם</legend>
+            <div class="chips"><label><input type="checkbox" name="need" value="אתר"><span>אתר</span></label><label><input type="checkbox" name="need" value="סרט"><span>סרט</span></label><label><input type="checkbox" name="need" value="שניהם"><span>שניהם</span></label></div>
+          </fieldset>
+          <div class="field"><label for="f-msg">ספרו קצת על הפרויקט (לא חובה)</label><textarea id="f-msg" name="msg" rows="3"></textarea></div>
+          <div class="trap" aria-hidden="true"><label for="f-site">Website</label><input id="f-site" name="company_site" tabindex="-1" autocomplete="off"></div>
+          <div><button class="btn solid" type="submit"><span class="shiny">שליחה</span></button></div>
+          <p class="form-note" role="status"></p>
+        </form>
+        <div class="channels" data-reveal="1.2">
+          <a class="channel" data-channel="whatsapp" href="#" target="_blank" rel="noopener">וואטסאפ<small></small></a><a class="channel" data-channel="email" href="#" target="_blank" rel="noopener">אימייל<small></small></a><a class="channel" data-channel="instagram" href="#" target="_blank" rel="noopener">אינסטגרם<small>@vorden.studio</small></a><a class="channel" data-channel="facebook" href="#" target="_blank" rel="noopener">פייסבוק<small>@vorden.studio</small></a>
+        </div>
+      </div>
+    </section>
+</main>
+
+<footer class="site-foot">
+  <span class="mark">VORDEN<small>STUDIO</small></span>
+  <nav><a href="index.html">בית</a><a href="services.html">שירותים</a><a href="contact.html">צור קשר</a></nav>
+  <span>© 2026 VORDEN STUDIO · כל הזכויות שמורות</span>
+</footer>
+
+<div class="film-modal" role="dialog" aria-modal="true" aria-label="VORDEN STUDIO">
+  <button class="close">סגירה ✕</button>
+  <video data-src="assets/video/vorden-film.mp4" poster="assets/img/hero-poster.jpg" controls playsinline preload="none"></video>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11.2.6/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@barba/core@2.10.3/dist/barba.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@barba/prefetch@2.2.0/dist/barba-prefetch.umd.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
